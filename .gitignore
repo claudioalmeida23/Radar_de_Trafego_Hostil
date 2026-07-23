@@ -1,0 +1,52 @@
+# =========================================================
+# Arquivos de Dados e Cache do Radar de Tráfego Hostil
+# =========================================================
+# Ignora arquivos de estado, logs e relatórios locais gerados pelo app
+radar_config.json
+radar_state.json
+radar_hostil.log
+relatorio_hostil.txt
+radar_threat_intel.json
+
+# =========================================================
+# Ambientes Virtuais e Dependências do Python
+# =========================================================
+venv/
+.venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# =========================================================
+# Byte-code / Caches do Python
+# =========================================================
+__pycache__/
+*.py[cod]
+*$py.class
+
+# =========================================================
+# Arquivos do Sistema Operacional
+# =========================================================
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Linux
+*~
+
+# =========================================================
+# Arquivos de Executáveis (caso use PyInstaller/cx_Freeze)
+# =========================================================
+build/
+dist/
+*.spec
